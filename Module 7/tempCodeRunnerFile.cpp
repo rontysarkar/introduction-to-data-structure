@@ -1,0 +1,1 @@
+delete_at_any_positin(head, 1);

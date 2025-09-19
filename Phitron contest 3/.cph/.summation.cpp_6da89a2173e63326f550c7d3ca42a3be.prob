@@ -1,0 +1,1 @@
+{"name":"Local: summation","url":"d:\\Phitron\\Basic DSA\\Phitron contest 3\\summation.cpp","tests":[{"id":1755270122030,"input":"5 2","output":"7"},{"id":1755270211614,"input":"2 3","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic DSA\\Phitron contest 3\\summation.cpp","group":"local","local":true}

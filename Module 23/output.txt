@@ -1,0 +1,3 @@
+mp 5
+ronty 2
+suton 10

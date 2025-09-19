@@ -1,0 +1,1 @@
+{"name":"Local: diamond_patteran","url":"r:\\Phitron\\Basic DSA\\Module 4 assignment\\diamond_patteran.cpp","tests":[{"id":1750871265495,"input":"5","output":"  *  \n * * \n*   *\n * * \n  *  \n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"r:\\Phitron\\Basic DSA\\Module 4 assignment\\diamond_patteran.cpp","group":"local","local":true}

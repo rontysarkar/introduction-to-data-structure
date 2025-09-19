@@ -1,0 +1,1 @@
+{"name":"Local: implement_Queue_in_singly","url":"d:\\Phitron\\Basic DSA\\Module 14\\implement_Queue_in_singly.cpp","tests":[{"id":1753032593285,"input":"5\n10 20 30 40 50 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Phitron\\Basic DSA\\Module 14\\implement_Queue_in_singly.cpp","group":"local","local":true}

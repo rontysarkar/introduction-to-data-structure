@@ -1,0 +1,1 @@
+{"name":"Local: vector_string","url":"r:\\Phitron\\Basic DSA\\Module 2\\vector_string.cpp","tests":[{"id":1750187659806,"input":"5\nronty ahmed\nsuton sarkar\nrabby ahmed\nnuso ahmed\nbappy ahmed","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"r:\\Phitron\\Basic DSA\\Module 2\\vector_string.cpp","group":"local","local":true}
